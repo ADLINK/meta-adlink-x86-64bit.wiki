@@ -1,4 +1,4 @@
-### Welcome to the ADLINK x86 Yocto wiki!
+### Welcome to the ADLINK Yocto x86 64bit wiki!
 <br>
 
 Here is show you how to use meta-adlink-x86-64bit layer to build & deploy image 
