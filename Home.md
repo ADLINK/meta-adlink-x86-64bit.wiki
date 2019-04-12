@@ -1,0 +1,10 @@
+### Welcome to the ADLINK x86 Yocto wiki!
+<br>
+
+Here is show you how to use meta-adlink-x86-64bit layer to build & deploy image on COM Express, SMARC amd Qseven products
+
+<ul>
+<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/01.-Build-Yocto-Image" target="_blank">Build Yocto Images</a></li>
+<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/02.-how-to-install-Yocto-Linux-into-eMMC" target="_blank">How to install Yocto Linux to USB Drive </a></li>
+<li><a href="https://github.com/ADLINK/meta-adlink-nxp/wiki/05.-Known-issues" target="_blank">Known Issues</a></li>
+</ul>
