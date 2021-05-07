@@ -1,7 +1,7 @@
 ### Welcome to the ADLINK Yocto x86 64bit wiki !
 <br>
 
-Below we show you you how to use the meta-adlink-x86-64bit layer to build & deploy a Yocto image on our x86-64 based COM Express, SMARC and Qseven
+Below we show you you how to use the meta-adlink-x86-64bit layer to build & deploy a Yocto image on our x86-64 based COM Express, SMARC, Qseven and Smart Panel
 
 <ul>
 <li><a href="https://github.com/ADLINK/meta-adlink-x86-64bit/wiki/01.-Build-Yocto-Image" target="_blank">Build Yocto Images</a></li>
