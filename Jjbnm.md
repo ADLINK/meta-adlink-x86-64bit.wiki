@@ -1,3 +1,0 @@
-
-# ![Yo](marlenegonzalez@gmail.com)
-
