@@ -79,6 +79,7 @@ SEMA - TIVA BMC Controller
 Add the Below line in local.conf and save it 
 $ IMAGE_INSTALL:append = " sema "
 ```
+Due to change in openvino github, please refer link [Here](https://github.com/ADLINK/meta-adlink-x86-64bit/wiki/openvino%E2%80%90inference%E2%80%90engine_2022.1.bb-Modification) to do modification in openvino recipe.
 
 
 2.3 Build the image
