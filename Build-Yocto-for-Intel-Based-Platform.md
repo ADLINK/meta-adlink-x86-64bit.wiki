@@ -51,7 +51,7 @@ For instance kirkstone branch
 ```sh
 repo init -u https://github.com/ADLINK/adlink-manifest -b intel-yocto-kirkstone -m adlink-x86-bit_v1.0.xml
 repo sync
-CONF=adlink source adlink-intel-setup-release.sh -b <build-dir>
+CONF=adlink source adlink-intel-setup-release.sh -b build
 ```
 Please check the SEMA controller in your board, please check below details 
 
