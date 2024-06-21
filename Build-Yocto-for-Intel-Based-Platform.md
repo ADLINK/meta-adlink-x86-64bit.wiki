@@ -11,7 +11,7 @@
 1.2 Essential host Packages are required to be installed on your host 
 
 ```sh
-$ sudo apt-get install gawk wget git diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint xterm zstd liblz4-tool curl git python-is-python3 autoconf nfs-common xutils-dev xsltproc docbook-utils fop dblatex xmlto git-lfs
+sudo apt-get install gawk wget git diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev pylint xterm zstd liblz4-tool curl git python-is-python3 autoconf nfs-common xutils-dev xsltproc docbook-utils fop dblatex xmlto git-lfs
 ```
 
 > **Note:** Don't use the root account to build Yocto. it might cause unpredictable errors.
@@ -19,18 +19,18 @@ $ sudo apt-get install gawk wget git diffstat unzip texinfo gcc-multilib build-e
  1.3 **"Google repo"** packages is required to be installed on your host 
 
 ```sh
-$ mkdir ~/bin (this step may not be needed if the bin folder already exists)
-$ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
-$ chmod a+x ~/bin/repo
-$ export PATH=${PATH}:~/bin
+mkdir ~/bin (this step may not be needed if the bin folder already exists)
+curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+chmod a+x ~/bin/repo
+export PATH=${PATH}:~/bin
 ```
 
 1.4 Before star to build the source, please make sure that git is set up properly with the commands below
 
 ```sh
-$ git config --global user.name "Your Name"
-$ git config --global user.email "Your Email"
-$ git config --list
+git config --global user.name "Your Name"
+git config --global user.email "Your Email"
+git config --list
 ```
 
 ## 2. Fetch the source from the git location as below
@@ -38,8 +38,8 @@ $ git config --list
 2.1 Create a working directory. we're creating "intel-yocto-bsp".
 
 ```sh
-$ mkdir intel-yocto-bsp 
-$ cd intel-yocto-bsp
+mkdir intel-yocto-bsp 
+cd intel-yocto-bsp
 ```
 
 2.2 Download the required meta-layers.
@@ -49,9 +49,9 @@ $ cd intel-yocto-bsp
 For instance kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b intel-yocto-kirkstone -m adlink-x86-bit_v1.0.xml
-$ repo sync
-$ CONF=adlink source adlink-intel-setup-release.sh -b <build-dir>
+repo init -u https://github.com/ADLINK/adlink-manifest -b intel-yocto-kirkstone -m adlink-x86-bit_v1.0.xml
+repo sync
+CONF=adlink source adlink-intel-setup-release.sh -b <build-dir>
 ```
 Please check the SEMA controller in your board, please check below details 
 
@@ -63,21 +63,21 @@ Modify the local.conf file as per SEMA controller in your board
 
 Edit the local.conf as below 
 ```sh
-#vi conf/local.conf
+gedit conf/local.conf
 ```
 
 SEMA - EC Controller
 
 ```sh
-Add the Below line in local.conf and save it 
-$ IMAGE_INSTALL:append = " semaec4.0 "
+# Add the Below line in local.conf and save it 
+IMAGE_INSTALL:append = " semaec4.0 "
 ```
 
 SEMA - TIVA BMC Controller
 
 ```sh
-Add the Below line in local.conf and save it 
-$ IMAGE_INSTALL:append = " sema "
+# Add the Below line in local.conf and save it 
+IMAGE_INSTALL:append = " sema "
 ```
 Due to change in openvino github, please refer link [Here](https://github.com/ADLINK/meta-adlink-x86-64bit/wiki/openvino%E2%80%90inference%E2%80%90engine_2022.1.bb-Modification) to do modification in openvino recipe.
 
@@ -85,7 +85,7 @@ Due to change in openvino github, please refer link [Here](https://github.com/AD
 2.3 Build the image
 
 ```sh
-$ bitbake core-image-xfce
+bitbake core-image-xfce
 ```
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
